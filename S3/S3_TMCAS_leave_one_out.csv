@@ -1,0 +1,3 @@
+subset,excluded_study_id,n_studies,n_encoder_based,n_generative,n_hybrid,median_score_lower,q1_score_lower,q3_score_lower,n_dataset_evaluation,pct_dataset_evaluation,n_baseline_comparison,pct_baseline_comparison,n_external_validation,pct_external_validation,n_near_operational_validation,pct_near_operational_validation,n_operational_validation,pct_operational_validation,n_QA5_Y_QA7_Y,n_QA5_Y_QA7_Y_QA3_Y_or_NA
+All included,,123,62,53,8,70.0,65.0,80.0,118,95.9,108,87.8,5,4.1,9,7.3,0,0.0,7,4
+Excluding TMCAS,N017932,122,62,53,7,70.0,65.0,80.0,117,95.9,107,87.7,4,3.3,9,7.4,0,0.0,7,4

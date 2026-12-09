@@ -1,0 +1,3 @@
+# Rights and source materials
+
+The study coding, eligibility decisions, quality-assessment records and derived summaries were prepared for the associated systematic review. Bibliographic metadata identify the cited sources. Source publications, proprietary database exports, and original aviation operational datasets are not included. Rights in third-party publications remain with their respective rights holders. No license to third-party content is granted by this repository. Please contact the corresponding author of the associated review regarding reuse of the author-prepared materials beyond applicable legal permissions.

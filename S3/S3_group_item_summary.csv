@@ -1,0 +1,161 @@
+dimension,group,item_id,item,n_studies,n_Y,n_P,n_N,n_U,n_NA,pct_all_Y,pct_all_P,pct_all_N,pct_all_U,pct_all_NA,n_applicable_assessed,pct_Y_applicable,pct_U_applicable
+model_route,Encoder-based PLMs,QA1,Research objectives and task definition,62,62,0,0,0,0,100.0,0.0,0.0,0.0,0.0,62,100.0,0.0
+model_route,Encoder-based PLMs,QA2,Data provenance and sample description,62,37,24,0,1,0,59.7,38.7,0.0,1.6,0.0,62,59.7,1.6
+model_route,Encoder-based PLMs,QA3,Annotation and reference quality,62,15,46,0,1,0,24.2,74.2,0.0,1.6,0.0,62,24.2,1.6
+model_route,Encoder-based PLMs,QA4,Model and method specification,62,47,14,1,0,0,75.8,22.6,1.6,0.0,0.0,62,75.8,0.0
+model_route,Encoder-based PLMs,QA5,Test independence and leakage control,62,5,47,1,6,3,8.1,75.8,1.6,9.7,4.8,59,8.5,10.2
+model_route,Encoder-based PLMs,QA6,Appropriateness of baselines and comparisons,62,37,21,0,0,4,59.7,33.9,0.0,0.0,6.5,58,63.8,0.0
+model_route,Encoder-based PLMs,QA7,Suitability of evaluation metrics,62,37,25,0,0,0,59.7,40.3,0.0,0.0,0.0,62,59.7,0.0
+model_route,Encoder-based PLMs,QA8,Results reporting and uncertainty,62,5,56,1,0,0,8.1,90.3,1.6,0.0,0.0,62,8.1,0.0
+model_route,Encoder-based PLMs,QA9,Error analysis and applicability limits,62,42,16,3,1,0,67.7,25.8,4.8,1.6,0.0,62,67.7,1.6
+model_route,Encoder-based PLMs,QA10,Reproducibility,62,8,53,0,1,0,12.9,85.5,0.0,1.6,0.0,62,12.9,1.6
+model_route,Generative PLMs,QA1,Research objectives and task definition,53,53,0,0,0,0,100.0,0.0,0.0,0.0,0.0,53,100.0,0.0
+model_route,Generative PLMs,QA2,Data provenance and sample description,53,28,25,0,0,0,52.8,47.2,0.0,0.0,0.0,53,52.8,0.0
+model_route,Generative PLMs,QA3,Annotation and reference quality,53,17,36,0,0,0,32.1,67.9,0.0,0.0,0.0,53,32.1,0.0
+model_route,Generative PLMs,QA4,Model and method specification,53,37,15,1,0,0,69.8,28.3,1.9,0.0,0.0,53,69.8,0.0
+model_route,Generative PLMs,QA5,Test independence and leakage control,53,5,24,4,19,1,9.4,45.3,7.5,35.8,1.9,52,9.6,36.5
+model_route,Generative PLMs,QA6,Appropriateness of baselines and comparisons,53,31,16,1,0,5,58.5,30.2,1.9,0.0,9.4,48,64.6,0.0
+model_route,Generative PLMs,QA7,Suitability of evaluation metrics,53,28,25,0,0,0,52.8,47.2,0.0,0.0,0.0,53,52.8,0.0
+model_route,Generative PLMs,QA8,Results reporting and uncertainty,53,4,49,0,0,0,7.5,92.5,0.0,0.0,0.0,53,7.5,0.0
+model_route,Generative PLMs,QA9,Error analysis and applicability limits,53,41,11,1,0,0,77.4,20.8,1.9,0.0,0.0,53,77.4,0.0
+model_route,Generative PLMs,QA10,Reproducibility,53,9,44,0,0,0,17.0,83.0,0.0,0.0,0.0,53,17.0,0.0
+model_route,Hybrid approaches,QA1,Research objectives and task definition,8,8,0,0,0,0,100.0,0.0,0.0,0.0,0.0,8,100.0,0.0
+model_route,Hybrid approaches,QA2,Data provenance and sample description,8,3,5,0,0,0,37.5,62.5,0.0,0.0,0.0,8,37.5,0.0
+model_route,Hybrid approaches,QA3,Annotation and reference quality,8,0,8,0,0,0,0.0,100.0,0.0,0.0,0.0,8,0.0,0.0
+model_route,Hybrid approaches,QA4,Model and method specification,8,4,4,0,0,0,50.0,50.0,0.0,0.0,0.0,8,50.0,0.0
+model_route,Hybrid approaches,QA5,Test independence and leakage control,8,1,6,0,0,1,12.5,75.0,0.0,0.0,12.5,7,14.3,0.0
+model_route,Hybrid approaches,QA6,Appropriateness of baselines and comparisons,8,4,3,0,1,0,50.0,37.5,0.0,12.5,0.0,8,50.0,12.5
+model_route,Hybrid approaches,QA7,Suitability of evaluation metrics,8,2,6,0,0,0,25.0,75.0,0.0,0.0,0.0,8,25.0,0.0
+model_route,Hybrid approaches,QA8,Results reporting and uncertainty,8,1,7,0,0,0,12.5,87.5,0.0,0.0,0.0,8,12.5,0.0
+model_route,Hybrid approaches,QA9,Error analysis and applicability limits,8,5,3,0,0,0,62.5,37.5,0.0,0.0,0.0,8,62.5,0.0
+model_route,Hybrid approaches,QA10,Reproducibility,8,0,8,0,0,0,0.0,100.0,0.0,0.0,0.0,8,0.0,0.0
+primary_context,ATC communication and operational semantics,QA1,Research objectives and task definition,24,24,0,0,0,0,100.0,0.0,0.0,0.0,0.0,24,100.0,0.0
+primary_context,ATC communication and operational semantics,QA2,Data provenance and sample description,24,14,10,0,0,0,58.3,41.7,0.0,0.0,0.0,24,58.3,0.0
+primary_context,ATC communication and operational semantics,QA3,Annotation and reference quality,24,4,20,0,0,0,16.7,83.3,0.0,0.0,0.0,24,16.7,0.0
+primary_context,ATC communication and operational semantics,QA4,Model and method specification,24,19,5,0,0,0,79.2,20.8,0.0,0.0,0.0,24,79.2,0.0
+primary_context,ATC communication and operational semantics,QA5,Test independence and leakage control,24,4,17,0,2,1,16.7,70.8,0.0,8.3,4.2,23,17.4,8.7
+primary_context,ATC communication and operational semantics,QA6,Appropriateness of baselines and comparisons,24,13,10,0,0,1,54.2,41.7,0.0,0.0,4.2,23,56.5,0.0
+primary_context,ATC communication and operational semantics,QA7,Suitability of evaluation metrics,24,17,7,0,0,0,70.8,29.2,0.0,0.0,0.0,24,70.8,0.0
+primary_context,ATC communication and operational semantics,QA8,Results reporting and uncertainty,24,2,22,0,0,0,8.3,91.7,0.0,0.0,0.0,24,8.3,0.0
+primary_context,ATC communication and operational semantics,QA9,Error analysis and applicability limits,24,14,8,2,0,0,58.3,33.3,8.3,0.0,0.0,24,58.3,0.0
+primary_context,ATC communication and operational semantics,QA10,Reproducibility,24,3,21,0,0,0,12.5,87.5,0.0,0.0,0.0,24,12.5,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA1,Research objectives and task definition,16,16,0,0,0,0,100.0,0.0,0.0,0.0,0.0,16,100.0,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA2,Data provenance and sample description,16,11,5,0,0,0,68.8,31.2,0.0,0.0,0.0,16,68.8,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA3,Annotation and reference quality,16,6,10,0,0,0,37.5,62.5,0.0,0.0,0.0,16,37.5,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA4,Model and method specification,16,12,4,0,0,0,75.0,25.0,0.0,0.0,0.0,16,75.0,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA5,Test independence and leakage control,16,0,11,1,4,0,0.0,68.8,6.2,25.0,0.0,16,0.0,25.0
+primary_context,"Aeronautical information, regulations, and procedures",QA6,Appropriateness of baselines and comparisons,16,12,4,0,0,0,75.0,25.0,0.0,0.0,0.0,16,75.0,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA7,Suitability of evaluation metrics,16,10,6,0,0,0,62.5,37.5,0.0,0.0,0.0,16,62.5,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA8,Results reporting and uncertainty,16,1,15,0,0,0,6.2,93.8,0.0,0.0,0.0,16,6.2,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA9,Error analysis and applicability limits,16,16,0,0,0,0,100.0,0.0,0.0,0.0,0.0,16,100.0,0.0
+primary_context,"Aeronautical information, regulations, and procedures",QA10,Reproducibility,16,6,10,0,0,0,37.5,62.5,0.0,0.0,0.0,16,37.5,0.0
+primary_context,Human factors analysis and training support,QA1,Research objectives and task definition,15,15,0,0,0,0,100.0,0.0,0.0,0.0,0.0,15,100.0,0.0
+primary_context,Human factors analysis and training support,QA2,Data provenance and sample description,15,10,5,0,0,0,66.7,33.3,0.0,0.0,0.0,15,66.7,0.0
+primary_context,Human factors analysis and training support,QA3,Annotation and reference quality,15,5,10,0,0,0,33.3,66.7,0.0,0.0,0.0,15,33.3,0.0
+primary_context,Human factors analysis and training support,QA4,Model and method specification,15,11,3,1,0,0,73.3,20.0,6.7,0.0,0.0,15,73.3,0.0
+primary_context,Human factors analysis and training support,QA5,Test independence and leakage control,15,0,7,2,5,1,0.0,46.7,13.3,33.3,6.7,14,0.0,35.7
+primary_context,Human factors analysis and training support,QA6,Appropriateness of baselines and comparisons,15,7,4,1,0,3,46.7,26.7,6.7,0.0,20.0,12,58.3,0.0
+primary_context,Human factors analysis and training support,QA7,Suitability of evaluation metrics,15,9,6,0,0,0,60.0,40.0,0.0,0.0,0.0,15,60.0,0.0
+primary_context,Human factors analysis and training support,QA8,Results reporting and uncertainty,15,2,13,0,0,0,13.3,86.7,0.0,0.0,0.0,15,13.3,0.0
+primary_context,Human factors analysis and training support,QA9,Error analysis and applicability limits,15,13,2,0,0,0,86.7,13.3,0.0,0.0,0.0,15,86.7,0.0
+primary_context,Human factors analysis and training support,QA10,Reproducibility,15,3,12,0,0,0,20.0,80.0,0.0,0.0,0.0,15,20.0,0.0
+primary_context,Maintenance and airworthiness information,QA1,Research objectives and task definition,13,13,0,0,0,0,100.0,0.0,0.0,0.0,0.0,13,100.0,0.0
+primary_context,Maintenance and airworthiness information,QA2,Data provenance and sample description,13,6,7,0,0,0,46.2,53.8,0.0,0.0,0.0,13,46.2,0.0
+primary_context,Maintenance and airworthiness information,QA3,Annotation and reference quality,13,2,10,0,1,0,15.4,76.9,0.0,7.7,0.0,13,15.4,7.7
+primary_context,Maintenance and airworthiness information,QA4,Model and method specification,13,8,5,0,0,0,61.5,38.5,0.0,0.0,0.0,13,61.5,0.0
+primary_context,Maintenance and airworthiness information,QA5,Test independence and leakage control,13,0,10,0,3,0,0.0,76.9,0.0,23.1,0.0,13,0.0,23.1
+primary_context,Maintenance and airworthiness information,QA6,Appropriateness of baselines and comparisons,13,7,6,0,0,0,53.8,46.2,0.0,0.0,0.0,13,53.8,0.0
+primary_context,Maintenance and airworthiness information,QA7,Suitability of evaluation metrics,13,3,10,0,0,0,23.1,76.9,0.0,0.0,0.0,13,23.1,0.0
+primary_context,Maintenance and airworthiness information,QA8,Results reporting and uncertainty,13,1,12,0,0,0,7.7,92.3,0.0,0.0,0.0,13,7.7,0.0
+primary_context,Maintenance and airworthiness information,QA9,Error analysis and applicability limits,13,4,8,1,0,0,30.8,61.5,7.7,0.0,0.0,13,30.8,0.0
+primary_context,Maintenance and airworthiness information,QA10,Reproducibility,13,0,13,0,0,0,0.0,100.0,0.0,0.0,0.0,13,0.0,0.0
+primary_context,Safety reports and accident/incident text analysis,QA1,Research objectives and task definition,55,55,0,0,0,0,100.0,0.0,0.0,0.0,0.0,55,100.0,0.0
+primary_context,Safety reports and accident/incident text analysis,QA2,Data provenance and sample description,55,27,27,0,1,0,49.1,49.1,0.0,1.8,0.0,55,49.1,1.8
+primary_context,Safety reports and accident/incident text analysis,QA3,Annotation and reference quality,55,15,40,0,0,0,27.3,72.7,0.0,0.0,0.0,55,27.3,0.0
+primary_context,Safety reports and accident/incident text analysis,QA4,Model and method specification,55,38,16,1,0,0,69.1,29.1,1.8,0.0,0.0,55,69.1,0.0
+primary_context,Safety reports and accident/incident text analysis,QA5,Test independence and leakage control,55,7,32,2,11,3,12.7,58.2,3.6,20.0,5.5,52,13.5,21.2
+primary_context,Safety reports and accident/incident text analysis,QA6,Appropriateness of baselines and comparisons,55,33,16,0,1,5,60.0,29.1,0.0,1.8,9.1,50,66.0,2.0
+primary_context,Safety reports and accident/incident text analysis,QA7,Suitability of evaluation metrics,55,28,27,0,0,0,50.9,49.1,0.0,0.0,0.0,55,50.9,0.0
+primary_context,Safety reports and accident/incident text analysis,QA8,Results reporting and uncertainty,55,4,50,1,0,0,7.3,90.9,1.8,0.0,0.0,55,7.3,0.0
+primary_context,Safety reports and accident/incident text analysis,QA9,Error analysis and applicability limits,55,41,12,1,1,0,74.5,21.8,1.8,1.8,0.0,55,74.5,1.8
+primary_context,Safety reports and accident/incident text analysis,QA10,Reproducibility,55,5,49,0,1,0,9.1,89.1,0.0,1.8,0.0,55,9.1,1.8
+publication_type,Conference paper,QA1,Research objectives and task definition,55,55,0,0,0,0,100.0,0.0,0.0,0.0,0.0,55,100.0,0.0
+publication_type,Conference paper,QA2,Data provenance and sample description,55,22,32,0,1,0,40.0,58.2,0.0,1.8,0.0,55,40.0,1.8
+publication_type,Conference paper,QA3,Annotation and reference quality,55,10,44,0,1,0,18.2,80.0,0.0,1.8,0.0,55,18.2,1.8
+publication_type,Conference paper,QA4,Model and method specification,55,33,22,0,0,0,60.0,40.0,0.0,0.0,0.0,55,60.0,0.0
+publication_type,Conference paper,QA5,Test independence and leakage control,55,5,30,4,14,2,9.1,54.5,7.3,25.5,3.6,53,9.4,26.4
+publication_type,Conference paper,QA6,Appropriateness of baselines and comparisons,55,27,21,1,1,5,49.1,38.2,1.8,1.8,9.1,50,54.0,2.0
+publication_type,Conference paper,QA7,Suitability of evaluation metrics,55,28,27,0,0,0,50.9,49.1,0.0,0.0,0.0,55,50.9,0.0
+publication_type,Conference paper,QA8,Results reporting and uncertainty,55,2,53,0,0,0,3.6,96.4,0.0,0.0,0.0,55,3.6,0.0
+publication_type,Conference paper,QA9,Error analysis and applicability limits,55,36,17,1,1,0,65.5,30.9,1.8,1.8,0.0,55,65.5,1.8
+publication_type,Conference paper,QA10,Reproducibility,55,4,50,0,1,0,7.3,90.9,0.0,1.8,0.0,55,7.3,1.8
+publication_type,Journal article,QA1,Research objectives and task definition,68,68,0,0,0,0,100.0,0.0,0.0,0.0,0.0,68,100.0,0.0
+publication_type,Journal article,QA2,Data provenance and sample description,68,46,22,0,0,0,67.6,32.4,0.0,0.0,0.0,68,67.6,0.0
+publication_type,Journal article,QA3,Annotation and reference quality,68,22,46,0,0,0,32.4,67.6,0.0,0.0,0.0,68,32.4,0.0
+publication_type,Journal article,QA4,Model and method specification,68,55,11,2,0,0,80.9,16.2,2.9,0.0,0.0,68,80.9,0.0
+publication_type,Journal article,QA5,Test independence and leakage control,68,6,47,1,11,3,8.8,69.1,1.5,16.2,4.4,65,9.2,16.9
+publication_type,Journal article,QA6,Appropriateness of baselines and comparisons,68,45,19,0,0,4,66.2,27.9,0.0,0.0,5.9,64,70.3,0.0
+publication_type,Journal article,QA7,Suitability of evaluation metrics,68,39,29,0,0,0,57.4,42.6,0.0,0.0,0.0,68,57.4,0.0
+publication_type,Journal article,QA8,Results reporting and uncertainty,68,8,59,1,0,0,11.8,86.8,1.5,0.0,0.0,68,11.8,0.0
+publication_type,Journal article,QA9,Error analysis and applicability limits,68,52,13,3,0,0,76.5,19.1,4.4,0.0,0.0,68,76.5,0.0
+publication_type,Journal article,QA10,Reproducibility,68,13,55,0,0,0,19.1,80.9,0.0,0.0,0.0,68,19.1,0.0
+first_verified_publication_year,2021,QA1,Research objectives and task definition,3,3,0,0,0,0,100.0,0.0,0.0,0.0,0.0,3,100.0,0.0
+first_verified_publication_year,2021,QA2,Data provenance and sample description,3,3,0,0,0,0,100.0,0.0,0.0,0.0,0.0,3,100.0,0.0
+first_verified_publication_year,2021,QA3,Annotation and reference quality,3,1,2,0,0,0,33.3,66.7,0.0,0.0,0.0,3,33.3,0.0
+first_verified_publication_year,2021,QA4,Model and method specification,3,2,1,0,0,0,66.7,33.3,0.0,0.0,0.0,3,66.7,0.0
+first_verified_publication_year,2021,QA5,Test independence and leakage control,3,0,3,0,0,0,0.0,100.0,0.0,0.0,0.0,3,0.0,0.0
+first_verified_publication_year,2021,QA6,Appropriateness of baselines and comparisons,3,2,1,0,0,0,66.7,33.3,0.0,0.0,0.0,3,66.7,0.0
+first_verified_publication_year,2021,QA7,Suitability of evaluation metrics,3,1,2,0,0,0,33.3,66.7,0.0,0.0,0.0,3,33.3,0.0
+first_verified_publication_year,2021,QA8,Results reporting and uncertainty,3,0,3,0,0,0,0.0,100.0,0.0,0.0,0.0,3,0.0,0.0
+first_verified_publication_year,2021,QA9,Error analysis and applicability limits,3,3,0,0,0,0,100.0,0.0,0.0,0.0,0.0,3,100.0,0.0
+first_verified_publication_year,2021,QA10,Reproducibility,3,0,3,0,0,0,0.0,100.0,0.0,0.0,0.0,3,0.0,0.0
+first_verified_publication_year,2022,QA1,Research objectives and task definition,4,4,0,0,0,0,100.0,0.0,0.0,0.0,0.0,4,100.0,0.0
+first_verified_publication_year,2022,QA2,Data provenance and sample description,4,2,2,0,0,0,50.0,50.0,0.0,0.0,0.0,4,50.0,0.0
+first_verified_publication_year,2022,QA3,Annotation and reference quality,4,1,3,0,0,0,25.0,75.0,0.0,0.0,0.0,4,25.0,0.0
+first_verified_publication_year,2022,QA4,Model and method specification,4,4,0,0,0,0,100.0,0.0,0.0,0.0,0.0,4,100.0,0.0
+first_verified_publication_year,2022,QA5,Test independence and leakage control,4,0,4,0,0,0,0.0,100.0,0.0,0.0,0.0,4,0.0,0.0
+first_verified_publication_year,2022,QA6,Appropriateness of baselines and comparisons,4,2,2,0,0,0,50.0,50.0,0.0,0.0,0.0,4,50.0,0.0
+first_verified_publication_year,2022,QA7,Suitability of evaluation metrics,4,3,1,0,0,0,75.0,25.0,0.0,0.0,0.0,4,75.0,0.0
+first_verified_publication_year,2022,QA8,Results reporting and uncertainty,4,0,4,0,0,0,0.0,100.0,0.0,0.0,0.0,4,0.0,0.0
+first_verified_publication_year,2022,QA9,Error analysis and applicability limits,4,4,0,0,0,0,100.0,0.0,0.0,0.0,0.0,4,100.0,0.0
+first_verified_publication_year,2022,QA10,Reproducibility,4,0,4,0,0,0,0.0,100.0,0.0,0.0,0.0,4,0.0,0.0
+first_verified_publication_year,2023,QA1,Research objectives and task definition,10,10,0,0,0,0,100.0,0.0,0.0,0.0,0.0,10,100.0,0.0
+first_verified_publication_year,2023,QA2,Data provenance and sample description,10,6,4,0,0,0,60.0,40.0,0.0,0.0,0.0,10,60.0,0.0
+first_verified_publication_year,2023,QA3,Annotation and reference quality,10,2,8,0,0,0,20.0,80.0,0.0,0.0,0.0,10,20.0,0.0
+first_verified_publication_year,2023,QA4,Model and method specification,10,9,1,0,0,0,90.0,10.0,0.0,0.0,0.0,10,90.0,0.0
+first_verified_publication_year,2023,QA5,Test independence and leakage control,10,0,8,0,2,0,0.0,80.0,0.0,20.0,0.0,10,0.0,20.0
+first_verified_publication_year,2023,QA6,Appropriateness of baselines and comparisons,10,8,1,0,0,1,80.0,10.0,0.0,0.0,10.0,9,88.9,0.0
+first_verified_publication_year,2023,QA7,Suitability of evaluation metrics,10,4,6,0,0,0,40.0,60.0,0.0,0.0,0.0,10,40.0,0.0
+first_verified_publication_year,2023,QA8,Results reporting and uncertainty,10,0,10,0,0,0,0.0,100.0,0.0,0.0,0.0,10,0.0,0.0
+first_verified_publication_year,2023,QA9,Error analysis and applicability limits,10,6,4,0,0,0,60.0,40.0,0.0,0.0,0.0,10,60.0,0.0
+first_verified_publication_year,2023,QA10,Reproducibility,10,1,9,0,0,0,10.0,90.0,0.0,0.0,0.0,10,10.0,0.0
+first_verified_publication_year,2024,QA1,Research objectives and task definition,23,23,0,0,0,0,100.0,0.0,0.0,0.0,0.0,23,100.0,0.0
+first_verified_publication_year,2024,QA2,Data provenance and sample description,23,10,13,0,0,0,43.5,56.5,0.0,0.0,0.0,23,43.5,0.0
+first_verified_publication_year,2024,QA3,Annotation and reference quality,23,2,20,0,1,0,8.7,87.0,0.0,4.3,0.0,23,8.7,4.3
+first_verified_publication_year,2024,QA4,Model and method specification,23,14,9,0,0,0,60.9,39.1,0.0,0.0,0.0,23,60.9,0.0
+first_verified_publication_year,2024,QA5,Test independence and leakage control,23,1,16,3,2,1,4.3,69.6,13.0,8.7,4.3,22,4.5,9.1
+first_verified_publication_year,2024,QA6,Appropriateness of baselines and comparisons,23,11,9,1,0,2,47.8,39.1,4.3,0.0,8.7,21,52.4,0.0
+first_verified_publication_year,2024,QA7,Suitability of evaluation metrics,23,9,14,0,0,0,39.1,60.9,0.0,0.0,0.0,23,39.1,0.0
+first_verified_publication_year,2024,QA8,Results reporting and uncertainty,23,3,20,0,0,0,13.0,87.0,0.0,0.0,0.0,23,13.0,0.0
+first_verified_publication_year,2024,QA9,Error analysis and applicability limits,23,16,7,0,0,0,69.6,30.4,0.0,0.0,0.0,23,69.6,0.0
+first_verified_publication_year,2024,QA10,Reproducibility,23,2,21,0,0,0,8.7,91.3,0.0,0.0,0.0,23,8.7,0.0
+first_verified_publication_year,2025,QA1,Research objectives and task definition,48,48,0,0,0,0,100.0,0.0,0.0,0.0,0.0,48,100.0,0.0
+first_verified_publication_year,2025,QA2,Data provenance and sample description,48,26,21,0,1,0,54.2,43.8,0.0,2.1,0.0,48,54.2,2.1
+first_verified_publication_year,2025,QA3,Annotation and reference quality,48,18,30,0,0,0,37.5,62.5,0.0,0.0,0.0,48,37.5,0.0
+first_verified_publication_year,2025,QA4,Model and method specification,48,35,13,0,0,0,72.9,27.1,0.0,0.0,0.0,48,72.9,0.0
+first_verified_publication_year,2025,QA5,Test independence and leakage control,48,6,24,0,15,3,12.5,50.0,0.0,31.2,6.2,45,13.3,33.3
+first_verified_publication_year,2025,QA6,Appropriateness of baselines and comparisons,48,27,16,0,0,5,56.2,33.3,0.0,0.0,10.4,43,62.8,0.0
+first_verified_publication_year,2025,QA7,Suitability of evaluation metrics,48,28,20,0,0,0,58.3,41.7,0.0,0.0,0.0,48,58.3,0.0
+first_verified_publication_year,2025,QA8,Results reporting and uncertainty,48,2,45,1,0,0,4.2,93.8,2.1,0.0,0.0,48,4.2,0.0
+first_verified_publication_year,2025,QA9,Error analysis and applicability limits,48,31,14,3,0,0,64.6,29.2,6.2,0.0,0.0,48,64.6,0.0
+first_verified_publication_year,2025,QA10,Reproducibility,48,11,36,0,1,0,22.9,75.0,0.0,2.1,0.0,48,22.9,2.1
+first_verified_publication_year,2026,QA1,Research objectives and task definition,35,35,0,0,0,0,100.0,0.0,0.0,0.0,0.0,35,100.0,0.0
+first_verified_publication_year,2026,QA2,Data provenance and sample description,35,21,14,0,0,0,60.0,40.0,0.0,0.0,0.0,35,60.0,0.0
+first_verified_publication_year,2026,QA3,Annotation and reference quality,35,8,27,0,0,0,22.9,77.1,0.0,0.0,0.0,35,22.9,0.0
+first_verified_publication_year,2026,QA4,Model and method specification,35,24,9,2,0,0,68.6,25.7,5.7,0.0,0.0,35,68.6,0.0
+first_verified_publication_year,2026,QA5,Test independence and leakage control,35,4,22,2,6,1,11.4,62.9,5.7,17.1,2.9,34,11.8,17.6
+first_verified_publication_year,2026,QA6,Appropriateness of baselines and comparisons,35,22,11,0,1,1,62.9,31.4,0.0,2.9,2.9,34,64.7,2.9
+first_verified_publication_year,2026,QA7,Suitability of evaluation metrics,35,22,13,0,0,0,62.9,37.1,0.0,0.0,0.0,35,62.9,0.0
+first_verified_publication_year,2026,QA8,Results reporting and uncertainty,35,5,30,0,0,0,14.3,85.7,0.0,0.0,0.0,35,14.3,0.0
+first_verified_publication_year,2026,QA9,Error analysis and applicability limits,35,28,5,1,1,0,80.0,14.3,2.9,2.9,0.0,35,80.0,2.9
+first_verified_publication_year,2026,QA10,Reproducibility,35,3,32,0,0,0,8.6,91.4,0.0,0.0,0.0,35,8.6,0.0

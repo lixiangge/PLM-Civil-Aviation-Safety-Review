@@ -1,0 +1,349 @@
+cross_tabulation,group,label,count,study_ids
+context x labels,Safety reports and accident/incident text analysis,classification_risk_identification,28,N000215;N000219;N002981;N003001;N003033;N003753;N003853;N003901;N005381;N013607;N013630;N013706;N014149;N014390;N014449;N014605;N015314;N015500;N015662;N015684;N015716;N015717;N015724;N015850;N016548;N018215;N018218;N018279
+context x labels,Safety reports and accident/incident text analysis,extraction_semantic_parsing,25,N003001;N003033;N003727;N003776;N003845;N003883;N005277;N005381;N013607;N013729;N014605;N015502;N015605;N015611;N015628;N015656;N015670;N015733;N017930;N018019;N018055;N018125;N018923;N018927;B119-01563
+context x labels,Safety reports and accident/incident text analysis,topic_semantic_representation,9,N003853;N007410;N014050;N015658;N015850;N016392;N017932;N018055;N018215
+context x labels,Safety reports and accident/incident text analysis,relation_network_analysis,9,N000219;N003845;N003883;N014050;N015605;N015670;N015733;N016392;N018279
+context x labels,Safety reports and accident/incident text analysis,knowledge_graph_construction,10,N003727;N003776;N003845;N003883;N014149;N015611;N015670;N018019;N018055;N018927
+context x labels,Safety reports and accident/incident text analysis,retrieval_question_answering,9,N002975;N003001;N003776;N003853;N013607;N013729;N014605;N018019;N018125
+context x labels,Safety reports and accident/incident text analysis,generation_reasoning,12,N003001;N003033;N003776;N013706;N015314;N015670;N015850;N016392;N017932;N018004;N018019;N018125
+context x labels,Safety reports and accident/incident text analysis,domain_specific_pretraining,8,N014390;N015314;N015500;N015716;N015717;N018215;N018218;N018279
+context x labels,Safety reports and accident/incident text analysis,full_parameter_finetuning,1,N015717
+context x labels,Safety reports and accident/incident text analysis,parameter_efficient_finetuning,3,N003845;N013706;N017932
+context x labels,Safety reports and accident/incident text analysis,supervised_task_training,38,N000215;N000219;N003727;N003776;N003845;N003853;N003901;N005277;N005381;N013630;N013706;N014149;N014390;N014449;N014605;N015314;N015500;N015502;N015605;N015611;N015628;N015656;N015662;N015684;N015716;N015717;N015724;N015733;N015850;N016392;N016548;N017932;N018215;N018218;N018279;N018923;N018927;B119-01563
+context x labels,Safety reports and accident/incident text analysis,data_augmentation,11,N003727;N003901;N005381;N013706;N015314;N015628;N016548;N017932;N018215;N018279;N018923
+context x labels,Safety reports and accident/incident text analysis,few_shot_training_adaptation,0,
+context x labels,Safety reports and accident/incident text analysis,zero_few_shot_prompting,16,N002975;N002981;N003001;N003033;N003753;N003776;N003845;N003883;N013607;N013729;N014149;N015670;N015850;N017930;N018019;N018125
+context x labels,Safety reports and accident/incident text analysis,chain_of_thought_structured_reasoning,4,N003845;N003883;N017930;N018019
+context x labels,Safety reports and accident/incident text analysis,domain_templates_output_constraints,16,N003001;N003033;N003753;N003776;N003845;N003883;N013607;N013706;N013729;N015314;N015670;N015850;N017930;N017932;N018019;N018125
+context x labels,Safety reports and accident/incident text analysis,retrieval_augmented_generation,8,N003001;N003753;N003776;N013607;N013706;N015670;N018019;N018125
+context x labels,Safety reports and accident/incident text analysis,knowledge_graph_output,10,N003727;N003776;N003845;N003883;N014149;N015611;N015670;N018019;N018055;N018927
+context x labels,Safety reports and accident/incident text analysis,knowledge_graph_enhancement,2,N013706;N018019
+context x labels,Safety reports and accident/incident text analysis,agent_multimodel_workflow,1,N015314
+context x labels,Safety reports and accident/incident text analysis,dataset_evaluation,53,N000215;N000219;N002975;N002981;N003001;N003033;N003727;N003753;N003776;N003845;N003853;N003883;N003901;N005277;N005381;N007410;N013607;N013630;N013706;N014149;N014390;N014449;N014605;N015314;N015500;N015502;N015605;N015611;N015628;N015656;N015658;N015662;N015670;N015684;N015716;N015717;N015724;N015733;N015850;N016392;N016548;N017930;N017932;N018004;N018019;N018055;N018125;N018215;N018218;N018279;N018923;N018927;B119-01563
+context x labels,Safety reports and accident/incident text analysis,baseline_comparison,46,N000215;N000219;N002975;N002981;N003001;N003727;N003753;N003845;N003853;N003883;N003901;N005277;N005381;N007410;N013607;N013706;N014149;N014390;N014449;N015314;N015500;N015502;N015605;N015611;N015628;N015656;N015658;N015670;N015684;N015716;N015717;N015724;N015733;N016392;N016548;N017930;N017932;N018019;N018055;N018125;N018215;N018218;N018279;N018923;N018927;B119-01563
+context x labels,Safety reports and accident/incident text analysis,ablation,23,N003845;N003901;N005381;N015314;N015500;N015502;N015605;N015611;N015628;N015656;N015658;N015684;N015717;N015724;N016548;N017930;N017932;N018019;N018125;N018215;N018279;N018923;B119-01563
+context x labels,Safety reports and accident/incident text analysis,external_validation,2,N013630;N017932
+context x labels,Safety reports and accident/incident text analysis,expert_evaluation,7,N007410;N013729;N014050;N015658;N015670;N017932;N018004
+context x labels,Safety reports and accident/incident text analysis,case_evaluation,11,N003845;N013630;N014050;N015502;N015716;N015717;N015733;N015850;N017932;N018004;N018279
+context x labels,Safety reports and accident/incident text analysis,near_operational_validation,0,
+context x labels,Safety reports and accident/incident text analysis,operational_validation,0,
+context x labels,Human factors analysis and training support,classification_risk_identification,10,N003053;N003774;N013710;N015667;N018056;N018288;N018302;N019990;N021572;B119-01785
+context x labels,Human factors analysis and training support,extraction_semantic_parsing,4,N013710;N015269;N015369;N018302
+context x labels,Human factors analysis and training support,topic_semantic_representation,3,N015269;N015369;N015667
+context x labels,Human factors analysis and training support,relation_network_analysis,1,N015269
+context x labels,Human factors analysis and training support,knowledge_graph_construction,1,N000216
+context x labels,Human factors analysis and training support,retrieval_question_answering,5,N000216;N003053;N003774;N015369;N021572
+context x labels,Human factors analysis and training support,generation_reasoning,11,N000216;N003053;N003774;N013710;N018056;N018120;N018156;N018288;N019990;N021572;B119-01785
+context x labels,Human factors analysis and training support,domain_specific_pretraining,0,
+context x labels,Human factors analysis and training support,full_parameter_finetuning,0,
+context x labels,Human factors analysis and training support,parameter_efficient_finetuning,0,
+context x labels,Human factors analysis and training support,supervised_task_training,2,N015667;N018302
+context x labels,Human factors analysis and training support,data_augmentation,1,N018302
+context x labels,Human factors analysis and training support,few_shot_training_adaptation,0,
+context x labels,Human factors analysis and training support,zero_few_shot_prompting,9,N000216;N003053;N003774;N013710;N015269;N018120;N018288;N021572;B119-01785
+context x labels,Human factors analysis and training support,chain_of_thought_structured_reasoning,1,N018156
+context x labels,Human factors analysis and training support,domain_templates_output_constraints,12,N000216;N003053;N003774;N013710;N015269;N018056;N018120;N018156;N018288;N019990;N021572;B119-01785
+context x labels,Human factors analysis and training support,retrieval_augmented_generation,4,N000216;N003053;N003774;N021572
+context x labels,Human factors analysis and training support,knowledge_graph_output,0,
+context x labels,Human factors analysis and training support,knowledge_graph_enhancement,1,N000216
+context x labels,Human factors analysis and training support,agent_multimodel_workflow,2,N000216;N018120
+context x labels,Human factors analysis and training support,dataset_evaluation,12,N000216;N003053;N003774;N013710;N015269;N015667;N018056;N018120;N018156;N018288;N018302;N021572
+context x labels,Human factors analysis and training support,baseline_comparison,10,N000216;N003053;N003774;N015667;N018120;N018156;N018288;N018302;N019990;N021572
+context x labels,Human factors analysis and training support,ablation,7,N000216;N003774;N015667;N018056;N018156;N018288;N018302
+context x labels,Human factors analysis and training support,external_validation,1,N018302
+context x labels,Human factors analysis and training support,expert_evaluation,8,N000216;N003053;N003774;N015369;N018120;N018288;N019990;B119-01785
+context x labels,Human factors analysis and training support,case_evaluation,10,N000216;N003053;N015269;N015369;N015667;N018056;N018288;N019990;N021572;B119-01785
+context x labels,Human factors analysis and training support,near_operational_validation,5,N003053;N003774;N018288;N018302;N021572
+context x labels,Human factors analysis and training support,operational_validation,0,
+context x labels,ATC communication and operational semantics,classification_risk_identification,14,N002988;N003724;N003837;N003925;N008387;N015309;N015343;N015615;N015661;N015665;N018430;N019334;N019754;B119-00391
+context x labels,ATC communication and operational semantics,extraction_semantic_parsing,17,N003724;N003804;N003837;N003925;N008387;N015309;N015343;N015607;N015665;N018430;N019334;N019646;N019754;N021578;N021580;B119-00220;B119-00391
+context x labels,ATC communication and operational semantics,topic_semantic_representation,2,N015603;N015661
+context x labels,ATC communication and operational semantics,relation_network_analysis,4,N004168;N015603;N015661;N019646
+context x labels,ATC communication and operational semantics,knowledge_graph_construction,1,N019646
+context x labels,ATC communication and operational semantics,retrieval_question_answering,2,N004168;N019646
+context x labels,ATC communication and operational semantics,generation_reasoning,5,N003925;N004168;N015256;N015343;N015412
+context x labels,ATC communication and operational semantics,domain_specific_pretraining,2,N015661;N015665
+context x labels,ATC communication and operational semantics,full_parameter_finetuning,1,N015309
+context x labels,ATC communication and operational semantics,parameter_efficient_finetuning,2,N003837;N021578
+context x labels,ATC communication and operational semantics,supervised_task_training,18,N002988;N003804;N003837;N008387;N015256;N015309;N015412;N015607;N015615;N015661;N015665;N018430;N019334;N019646;N019754;N021578;B119-00220;B119-00391
+context x labels,ATC communication and operational semantics,data_augmentation,6,N003804;N003837;N015665;N018430;N019754;B119-00391
+context x labels,ATC communication and operational semantics,few_shot_training_adaptation,0,
+context x labels,ATC communication and operational semantics,zero_few_shot_prompting,6,N003724;N003925;N004168;N015343;N021578;N021580
+context x labels,ATC communication and operational semantics,chain_of_thought_structured_reasoning,0,
+context x labels,ATC communication and operational semantics,domain_templates_output_constraints,10,N003724;N003837;N003925;N004168;N015256;N015343;N015412;N019754;N021578;N021580
+context x labels,ATC communication and operational semantics,retrieval_augmented_generation,1,N003925
+context x labels,ATC communication and operational semantics,knowledge_graph_output,1,N019646
+context x labels,ATC communication and operational semantics,knowledge_graph_enhancement,2,N004168;N019646
+context x labels,ATC communication and operational semantics,agent_multimodel_workflow,5,N002988;N003925;N004168;N015343;B119-00391
+context x labels,ATC communication and operational semantics,dataset_evaluation,24,N002988;N003724;N003804;N003837;N003925;N004168;N008387;N015256;N015309;N015343;N015412;N015603;N015607;N015615;N015661;N015665;N018430;N019334;N019646;N019754;N021578;N021580;B119-00220;B119-00391
+context x labels,ATC communication and operational semantics,baseline_comparison,23,N002988;N003724;N003804;N003837;N003925;N004168;N008387;N015256;N015309;N015343;N015412;N015603;N015607;N015615;N015661;N015665;N018430;N019334;N019646;N019754;N021578;N021580;B119-00391
+context x labels,ATC communication and operational semantics,ablation,14,N003804;N003837;N003925;N008387;N015309;N015343;N015412;N015607;N015615;N015661;N015665;N018430;N019646;N019754
+context x labels,ATC communication and operational semantics,external_validation,2,N018430;N021578
+context x labels,ATC communication and operational semantics,expert_evaluation,1,N004168
+context x labels,ATC communication and operational semantics,case_evaluation,5,N003837;N004168;N015603;N015665;N019646
+context x labels,ATC communication and operational semantics,near_operational_validation,3,N018430;N021578;B119-00391
+context x labels,ATC communication and operational semantics,operational_validation,0,
+context x labels,Maintenance and airworthiness information,classification_risk_identification,6,N003779;N014055;N018032;N019474;N019792;N020068
+context x labels,Maintenance and airworthiness information,extraction_semantic_parsing,6,N000344;N002976;N003192;N017916;N017928;N018099
+context x labels,Maintenance and airworthiness information,topic_semantic_representation,0,
+context x labels,Maintenance and airworthiness information,relation_network_analysis,0,
+context x labels,Maintenance and airworthiness information,knowledge_graph_construction,7,N000344;N002976;N003192;N003766;N017928;N018099;N019474
+context x labels,Maintenance and airworthiness information,retrieval_question_answering,6,N000344;N003192;N003766;N003779;N018032;N018099
+context x labels,Maintenance and airworthiness information,generation_reasoning,5,N003766;N003779;N017916;N018032;N018099
+context x labels,Maintenance and airworthiness information,domain_specific_pretraining,1,N018099
+context x labels,Maintenance and airworthiness information,full_parameter_finetuning,0,
+context x labels,Maintenance and airworthiness information,parameter_efficient_finetuning,5,N003766;N003779;N017928;N018032;N019474
+context x labels,Maintenance and airworthiness information,supervised_task_training,11,N003192;N003766;N003779;N014055;N017916;N017928;N018032;N018099;N019474;N019792;N020068
+context x labels,Maintenance and airworthiness information,data_augmentation,1,N019474
+context x labels,Maintenance and airworthiness information,few_shot_training_adaptation,0,
+context x labels,Maintenance and airworthiness information,zero_few_shot_prompting,4,N000344;N002976;N018032;N019474
+context x labels,Maintenance and airworthiness information,chain_of_thought_structured_reasoning,0,
+context x labels,Maintenance and airworthiness information,domain_templates_output_constraints,7,N000344;N002976;N003766;N003779;N017916;N017928;N018032
+context x labels,Maintenance and airworthiness information,retrieval_augmented_generation,3,N003766;N003779;N018032
+context x labels,Maintenance and airworthiness information,knowledge_graph_output,6,N000344;N002976;N003192;N017928;N018099;N019474
+context x labels,Maintenance and airworthiness information,knowledge_graph_enhancement,4,N000344;N003192;N003766;N018099
+context x labels,Maintenance and airworthiness information,agent_multimodel_workflow,2,N002976;N018032
+context x labels,Maintenance and airworthiness information,dataset_evaluation,13,N000344;N002976;N003192;N003766;N003779;N014055;N017916;N017928;N018032;N018099;N019474;N019792;N020068
+context x labels,Maintenance and airworthiness information,baseline_comparison,13,N000344;N002976;N003192;N003766;N003779;N014055;N017916;N017928;N018032;N018099;N019474;N019792;N020068
+context x labels,Maintenance and airworthiness information,ablation,4,N000344;N017928;N018032;N019474
+context x labels,Maintenance and airworthiness information,external_validation,0,
+context x labels,Maintenance and airworthiness information,expert_evaluation,1,N018032
+context x labels,Maintenance and airworthiness information,case_evaluation,5,N000344;N003192;N003779;N018099;N019474
+context x labels,Maintenance and airworthiness information,near_operational_validation,0,
+context x labels,Maintenance and airworthiness information,operational_validation,0,
+context x labels,"Aeronautical information, regulations, and procedures",classification_risk_identification,7,N000174;N003803;N003860;N012970;N015358;N015604;N021596
+context x labels,"Aeronautical information, regulations, and procedures",extraction_semantic_parsing,9,N000174;N003860;N012944;N014524;N015239;N015358;N015604;N018352;B119-00528
+context x labels,"Aeronautical information, regulations, and procedures",topic_semantic_representation,0,
+context x labels,"Aeronautical information, regulations, and procedures",relation_network_analysis,0,
+context x labels,"Aeronautical information, regulations, and procedures",knowledge_graph_construction,2,N015358;N015604
+context x labels,"Aeronautical information, regulations, and procedures",retrieval_question_answering,3,N012970;N014524;N018181
+context x labels,"Aeronautical information, regulations, and procedures",generation_reasoning,9,N000123;N000174;N003803;N003860;N003899;N012944;N012970;N013769;N018181
+context x labels,"Aeronautical information, regulations, and procedures",domain_specific_pretraining,3,N000174;N014524;B119-00528
+context x labels,"Aeronautical information, regulations, and procedures",full_parameter_finetuning,0,
+context x labels,"Aeronautical information, regulations, and procedures",parameter_efficient_finetuning,1,N015358
+context x labels,"Aeronautical information, regulations, and procedures",supervised_task_training,9,N000174;N003803;N012944;N014524;N015239;N015358;N015604;N021596;B119-00528
+context x labels,"Aeronautical information, regulations, and procedures",data_augmentation,1,N021596
+context x labels,"Aeronautical information, regulations, and procedures",few_shot_training_adaptation,0,
+context x labels,"Aeronautical information, regulations, and procedures",zero_few_shot_prompting,6,N000123;N003860;N003899;N012970;N013769;N018352
+context x labels,"Aeronautical information, regulations, and procedures",chain_of_thought_structured_reasoning,3,N003803;N012944;N013769
+context x labels,"Aeronautical information, regulations, and procedures",domain_templates_output_constraints,10,N000123;N003803;N003860;N003899;N012944;N012970;N013769;N015358;N018181;N018352
+context x labels,"Aeronautical information, regulations, and procedures",retrieval_augmented_generation,3,N003899;N012944;N018181
+context x labels,"Aeronautical information, regulations, and procedures",knowledge_graph_output,2,N015358;N015604
+context x labels,"Aeronautical information, regulations, and procedures",knowledge_graph_enhancement,1,N012944
+context x labels,"Aeronautical information, regulations, and procedures",agent_multimodel_workflow,2,N003803;N018352
+context x labels,"Aeronautical information, regulations, and procedures",dataset_evaluation,16,N000123;N000174;N003803;N003860;N003899;N012944;N012970;N013769;N014524;N015239;N015358;N015604;N018181;N018352;N021596;B119-00528
+context x labels,"Aeronautical information, regulations, and procedures",baseline_comparison,16,N000123;N000174;N003803;N003860;N003899;N012944;N012970;N013769;N014524;N015239;N015358;N015604;N018181;N018352;N021596;B119-00528
+context x labels,"Aeronautical information, regulations, and procedures",ablation,8,N000174;N003803;N012944;N015239;N015358;N018181;N018352;B119-00528
+context x labels,"Aeronautical information, regulations, and procedures",external_validation,0,
+context x labels,"Aeronautical information, regulations, and procedures",expert_evaluation,1,N012970
+context x labels,"Aeronautical information, regulations, and procedures",case_evaluation,1,N015239
+context x labels,"Aeronautical information, regulations, and procedures",near_operational_validation,1,N015239
+context x labels,"Aeronautical information, regulations, and procedures",operational_validation,0,
+model x labels,Encoder-based PLMs,classification_risk_identification,37,N000174;N000215;N000219;N002988;N003853;N003901;N005381;N008387;N013630;N014055;N014149;N014390;N014449;N014605;N015309;N015500;N015604;N015615;N015661;N015662;N015665;N015667;N015684;N015716;N015717;N015724;N016548;N018215;N018218;N018279;N018430;N019334;N019754;N019792;N020068;N021596;B119-00391
+model x labels,Encoder-based PLMs,extraction_semantic_parsing,31,N000174;N003192;N003727;N003804;N005277;N005381;N008387;N014524;N014605;N015239;N015309;N015369;N015502;N015604;N015605;N015607;N015611;N015628;N015656;N015665;N015733;N018430;N018923;N018927;N019334;N019646;N019754;B119-00220;B119-00391;B119-00528;B119-01563
+model x labels,Encoder-based PLMs,topic_semantic_representation,9,N003853;N007410;N014050;N015369;N015603;N015658;N015661;N015667;N018215
+model x labels,Encoder-based PLMs,relation_network_analysis,8,N000219;N014050;N015603;N015605;N015661;N015733;N018279;N019646
+model x labels,Encoder-based PLMs,knowledge_graph_construction,7,N003192;N003727;N014149;N015604;N015611;N018927;N019646
+model x labels,Encoder-based PLMs,retrieval_question_answering,6,N003192;N003853;N014524;N014605;N015369;N019646
+model x labels,Encoder-based PLMs,generation_reasoning,2,N000174;N015412
+model x labels,Encoder-based PLMs,domain_specific_pretraining,12,N000174;N014390;N014524;N015500;N015661;N015665;N015716;N015717;N018215;N018218;N018279;B119-00528
+model x labels,Encoder-based PLMs,full_parameter_finetuning,2,N015309;N015717
+model x labels,Encoder-based PLMs,parameter_efficient_finetuning,0,
+model x labels,Encoder-based PLMs,supervised_task_training,57,N000174;N000215;N000219;N002988;N003192;N003727;N003804;N003853;N003901;N005277;N005381;N008387;N013630;N014055;N014149;N014390;N014449;N014524;N014605;N015239;N015309;N015412;N015500;N015502;N015604;N015605;N015607;N015611;N015615;N015628;N015656;N015661;N015662;N015665;N015667;N015684;N015716;N015717;N015724;N015733;N016548;N018215;N018218;N018279;N018430;N018923;N018927;N019334;N019646;N019754;N019792;N020068;N021596;B119-00220;B119-00391;B119-00528;B119-01563
+model x labels,Encoder-based PLMs,data_augmentation,14,N003727;N003804;N003901;N005381;N015628;N015665;N016548;N018215;N018279;N018430;N018923;N019754;N021596;B119-00391
+model x labels,Encoder-based PLMs,few_shot_training_adaptation,0,
+model x labels,Encoder-based PLMs,zero_few_shot_prompting,1,N014149
+model x labels,Encoder-based PLMs,chain_of_thought_structured_reasoning,0,
+model x labels,Encoder-based PLMs,domain_templates_output_constraints,2,N015412;N019754
+model x labels,Encoder-based PLMs,retrieval_augmented_generation,0,
+model x labels,Encoder-based PLMs,knowledge_graph_output,7,N003192;N003727;N014149;N015604;N015611;N018927;N019646
+model x labels,Encoder-based PLMs,knowledge_graph_enhancement,2,N003192;N019646
+model x labels,Encoder-based PLMs,agent_multimodel_workflow,2,N002988;B119-00391
+model x labels,Encoder-based PLMs,dataset_evaluation,60,N000174;N000215;N000219;N002988;N003192;N003727;N003804;N003853;N003901;N005277;N005381;N007410;N008387;N013630;N014055;N014149;N014390;N014449;N014524;N014605;N015239;N015309;N015412;N015500;N015502;N015603;N015604;N015605;N015607;N015611;N015615;N015628;N015656;N015658;N015661;N015662;N015665;N015667;N015684;N015716;N015717;N015724;N015733;N016548;N018215;N018218;N018279;N018430;N018923;N018927;N019334;N019646;N019754;N019792;N020068;N021596;B119-00220;B119-00391;B119-00528;B119-01563
+model x labels,Encoder-based PLMs,baseline_comparison,56,N000174;N000215;N000219;N002988;N003192;N003727;N003804;N003853;N003901;N005277;N005381;N007410;N008387;N014055;N014149;N014390;N014449;N014524;N015239;N015309;N015412;N015500;N015502;N015603;N015604;N015605;N015607;N015611;N015615;N015628;N015656;N015658;N015661;N015665;N015667;N015684;N015716;N015717;N015724;N015733;N016548;N018215;N018218;N018279;N018430;N018923;N018927;N019334;N019646;N019754;N019792;N020068;N021596;B119-00391;B119-00528;B119-01563
+model x labels,Encoder-based PLMs,ablation,32,N000174;N003804;N003901;N005381;N008387;N015239;N015309;N015412;N015500;N015502;N015605;N015607;N015611;N015615;N015628;N015656;N015658;N015661;N015665;N015667;N015684;N015717;N015724;N016548;N018215;N018279;N018430;N018923;N019646;N019754;B119-00528;B119-01563
+model x labels,Encoder-based PLMs,external_validation,2,N013630;N018430
+model x labels,Encoder-based PLMs,expert_evaluation,4,N007410;N014050;N015369;N015658
+model x labels,Encoder-based PLMs,case_evaluation,14,N003192;N013630;N014050;N015239;N015369;N015502;N015603;N015665;N015667;N015716;N015717;N015733;N018279;N019646
+model x labels,Encoder-based PLMs,near_operational_validation,3,N015239;N018430;B119-00391
+model x labels,Encoder-based PLMs,operational_validation,0,
+model x labels,Generative PLMs,classification_risk_identification,25,N002981;N003001;N003033;N003053;N003724;N003753;N003774;N003779;N003803;N003837;N003860;N003925;N012970;N013607;N013706;N013710;N015343;N018032;N018056;N018288;N018302;N019474;N019990;N021572;B119-01785
+model x labels,Generative PLMs,extraction_semantic_parsing,25,N002976;N003001;N003033;N003724;N003837;N003845;N003860;N003883;N003925;N012944;N013607;N013710;N013729;N015269;N015343;N015670;N017916;N017928;N017930;N018019;N018125;N018302;N018352;N021578;N021580
+model x labels,Generative PLMs,topic_semantic_representation,2,N015269;N016392
+model x labels,Generative PLMs,relation_network_analysis,6,N003845;N003883;N004168;N015269;N015670;N016392
+model x labels,Generative PLMs,knowledge_graph_construction,9,N000216;N002976;N003766;N003845;N003883;N015670;N017928;N018019;N019474
+model x labels,Generative PLMs,retrieval_question_answering,16,N000216;N002975;N003001;N003053;N003766;N003774;N003779;N004168;N012970;N013607;N013729;N018019;N018032;N018125;N018181;N021572
+model x labels,Generative PLMs,generation_reasoning,35,N000123;N000216;N003001;N003033;N003053;N003766;N003774;N003779;N003803;N003860;N003899;N003925;N004168;N012944;N012970;N013706;N013710;N013769;N015256;N015343;N015670;N016392;N017916;N018004;N018019;N018032;N018056;N018120;N018125;N018156;N018181;N018288;N019990;N021572;B119-01785
+model x labels,Generative PLMs,domain_specific_pretraining,0,
+model x labels,Generative PLMs,full_parameter_finetuning,0,
+model x labels,Generative PLMs,parameter_efficient_finetuning,9,N003766;N003779;N003837;N003845;N013706;N017928;N018032;N019474;N021578
+model x labels,Generative PLMs,supervised_task_training,15,N003766;N003779;N003803;N003837;N003845;N012944;N013706;N015256;N016392;N017916;N017928;N018032;N018302;N019474;N021578
+model x labels,Generative PLMs,data_augmentation,4,N003837;N013706;N018302;N019474
+model x labels,Generative PLMs,few_shot_training_adaptation,0,
+model x labels,Generative PLMs,zero_few_shot_prompting,37,N000123;N000216;N002975;N002976;N002981;N003001;N003033;N003053;N003724;N003753;N003774;N003845;N003860;N003883;N003899;N003925;N004168;N012970;N013607;N013710;N013729;N013769;N015269;N015343;N015670;N017930;N018019;N018032;N018120;N018125;N018288;N018352;N019474;N021572;N021578;N021580;B119-01785
+model x labels,Generative PLMs,chain_of_thought_structured_reasoning,8,N003803;N003845;N003883;N012944;N013769;N017930;N018019;N018156
+model x labels,Generative PLMs,domain_templates_output_constraints,47,N000123;N000216;N002976;N003001;N003033;N003053;N003724;N003753;N003766;N003774;N003779;N003803;N003837;N003845;N003860;N003883;N003899;N003925;N004168;N012944;N012970;N013607;N013706;N013710;N013729;N013769;N015256;N015269;N015343;N015670;N017916;N017928;N017930;N018019;N018032;N018056;N018120;N018125;N018156;N018181;N018288;N018352;N019990;N021572;N021578;N021580;B119-01785
+model x labels,Generative PLMs,retrieval_augmented_generation,18,N000216;N003001;N003053;N003753;N003766;N003774;N003779;N003899;N003925;N012944;N013607;N013706;N015670;N018019;N018032;N018125;N018181;N021572
+model x labels,Generative PLMs,knowledge_graph_output,7,N002976;N003845;N003883;N015670;N017928;N018019;N019474
+model x labels,Generative PLMs,knowledge_graph_enhancement,6,N000216;N003766;N004168;N012944;N013706;N018019
+model x labels,Generative PLMs,agent_multimodel_workflow,9,N000216;N002976;N003803;N003925;N004168;N015343;N018032;N018120;N018352
+model x labels,Generative PLMs,dataset_evaluation,50,N000123;N000216;N002975;N002976;N002981;N003001;N003033;N003053;N003724;N003753;N003766;N003774;N003779;N003803;N003837;N003845;N003860;N003883;N003899;N003925;N004168;N012944;N012970;N013607;N013706;N013710;N013769;N015256;N015269;N015343;N015670;N016392;N017916;N017928;N017930;N018004;N018019;N018032;N018056;N018120;N018125;N018156;N018181;N018288;N018302;N018352;N019474;N021572;N021578;N021580
+model x labels,Generative PLMs,baseline_comparison,46,N000123;N000216;N002975;N002976;N002981;N003001;N003053;N003724;N003753;N003766;N003774;N003779;N003803;N003837;N003845;N003860;N003883;N003899;N003925;N004168;N012944;N012970;N013607;N013706;N013769;N015256;N015343;N015670;N016392;N017916;N017928;N017930;N018019;N018032;N018120;N018125;N018156;N018181;N018288;N018302;N018352;N019474;N019990;N021572;N021578;N021580
+model x labels,Generative PLMs,ablation,20,N000216;N003774;N003803;N003837;N003845;N003925;N012944;N015343;N017928;N017930;N018019;N018032;N018056;N018125;N018156;N018181;N018288;N018302;N018352;N019474
+model x labels,Generative PLMs,external_validation,2,N018302;N021578
+model x labels,Generative PLMs,expert_evaluation,13,N000216;N003053;N003774;N004168;N012970;N013729;N015670;N018004;N018032;N018120;N018288;N019990;B119-01785
+model x labels,Generative PLMs,case_evaluation,14,N000216;N003053;N003779;N003837;N003845;N004168;N015269;N018004;N018056;N018288;N019474;N019990;N021572;B119-01785
+model x labels,Generative PLMs,near_operational_validation,6,N003053;N003774;N018288;N018302;N021572;N021578
+model x labels,Generative PLMs,operational_validation,0,
+model x labels,Hybrid approaches,classification_risk_identification,3,N015314;N015358;N015850
+model x labels,Hybrid approaches,extraction_semantic_parsing,5,N000344;N003776;N015358;N018055;N018099
+model x labels,Hybrid approaches,topic_semantic_representation,3,N015850;N017932;N018055
+model x labels,Hybrid approaches,relation_network_analysis,0,
+model x labels,Hybrid approaches,knowledge_graph_construction,5,N000344;N003776;N015358;N018055;N018099
+model x labels,Hybrid approaches,retrieval_question_answering,3,N000344;N003776;N018099
+model x labels,Hybrid approaches,generation_reasoning,5,N003776;N015314;N015850;N017932;N018099
+model x labels,Hybrid approaches,domain_specific_pretraining,2,N015314;N018099
+model x labels,Hybrid approaches,full_parameter_finetuning,0,
+model x labels,Hybrid approaches,parameter_efficient_finetuning,2,N015358;N017932
+model x labels,Hybrid approaches,supervised_task_training,6,N003776;N015314;N015358;N015850;N017932;N018099
+model x labels,Hybrid approaches,data_augmentation,2,N015314;N017932
+model x labels,Hybrid approaches,few_shot_training_adaptation,0,
+model x labels,Hybrid approaches,zero_few_shot_prompting,3,N000344;N003776;N015850
+model x labels,Hybrid approaches,chain_of_thought_structured_reasoning,0,
+model x labels,Hybrid approaches,domain_templates_output_constraints,6,N000344;N003776;N015314;N015358;N015850;N017932
+model x labels,Hybrid approaches,retrieval_augmented_generation,1,N003776
+model x labels,Hybrid approaches,knowledge_graph_output,5,N000344;N003776;N015358;N018055;N018099
+model x labels,Hybrid approaches,knowledge_graph_enhancement,2,N000344;N018099
+model x labels,Hybrid approaches,agent_multimodel_workflow,1,N015314
+model x labels,Hybrid approaches,dataset_evaluation,8,N000344;N003776;N015314;N015358;N015850;N017932;N018055;N018099
+model x labels,Hybrid approaches,baseline_comparison,6,N000344;N015314;N015358;N017932;N018055;N018099
+model x labels,Hybrid approaches,ablation,4,N000344;N015314;N015358;N017932
+model x labels,Hybrid approaches,external_validation,1,N017932
+model x labels,Hybrid approaches,expert_evaluation,1,N017932
+model x labels,Hybrid approaches,case_evaluation,4,N000344;N015850;N017932;N018099
+model x labels,Hybrid approaches,near_operational_validation,0,
+model x labels,Hybrid approaches,operational_validation,0,
+task x method,classification_risk_identification,domain_specific_pretraining,11,N000174;N014390;N015314;N015500;N015661;N015665;N015716;N015717;N018215;N018218;N018279
+task x method,classification_risk_identification,full_parameter_finetuning,2,N015309;N015717
+task x method,classification_risk_identification,parameter_efficient_finetuning,6,N003779;N003837;N013706;N015358;N018032;N019474
+task x method,classification_risk_identification,supervised_task_training,47,N000174;N000215;N000219;N002988;N003779;N003803;N003837;N003853;N003901;N005381;N008387;N013630;N013706;N014055;N014149;N014390;N014449;N014605;N015309;N015314;N015358;N015500;N015604;N015615;N015661;N015662;N015665;N015667;N015684;N015716;N015717;N015724;N015850;N016548;N018032;N018215;N018218;N018279;N018302;N018430;N019334;N019474;N019754;N019792;N020068;N021596;B119-00391
+task x method,classification_risk_identification,data_augmentation,15,N003837;N003901;N005381;N013706;N015314;N015665;N016548;N018215;N018279;N018302;N018430;N019474;N019754;N021596;B119-00391
+task x method,classification_risk_identification,few_shot_training_adaptation,0,
+task x method,classification_risk_identification,zero_few_shot_prompting,20,N002981;N003001;N003033;N003053;N003724;N003753;N003774;N003860;N003925;N012970;N013607;N013710;N014149;N015343;N015850;N018032;N018288;N019474;N021572;B119-01785
+task x method,classification_risk_identification,chain_of_thought_structured_reasoning,1,N003803
+task x method,classification_risk_identification,domain_templates_output_constraints,26,N003001;N003033;N003053;N003724;N003753;N003774;N003779;N003803;N003837;N003860;N003925;N012970;N013607;N013706;N013710;N015314;N015343;N015358;N015850;N018032;N018056;N018288;N019754;N019990;N021572;B119-01785
+task x method,classification_risk_identification,retrieval_augmented_generation,10,N003001;N003053;N003753;N003774;N003779;N003925;N013607;N013706;N018032;N021572
+task x method,classification_risk_identification,knowledge_graph_output,4,N014149;N015358;N015604;N019474
+task x method,classification_risk_identification,knowledge_graph_enhancement,1,N013706
+task x method,classification_risk_identification,agent_multimodel_workflow,7,N002988;N003803;N003925;N015314;N015343;N018032;B119-00391
+task x method,extraction_semantic_parsing,domain_specific_pretraining,5,N000174;N014524;N015665;N018099;B119-00528
+task x method,extraction_semantic_parsing,full_parameter_finetuning,1,N015309
+task x method,extraction_semantic_parsing,parameter_efficient_finetuning,5,N003837;N003845;N015358;N017928;N021578
+task x method,extraction_semantic_parsing,supervised_task_training,40,N000174;N003192;N003727;N003776;N003804;N003837;N003845;N005277;N005381;N008387;N012944;N014524;N014605;N015239;N015309;N015358;N015502;N015604;N015605;N015607;N015611;N015628;N015656;N015665;N015733;N017916;N017928;N018099;N018302;N018430;N018923;N018927;N019334;N019646;N019754;N021578;B119-00220;B119-00391;B119-00528;B119-01563
+task x method,extraction_semantic_parsing,data_augmentation,11,N003727;N003804;N003837;N005381;N015628;N015665;N018302;N018430;N018923;N019754;B119-00391
+task x method,extraction_semantic_parsing,few_shot_training_adaptation,0,
+task x method,extraction_semantic_parsing,zero_few_shot_prompting,22,N000344;N002976;N003001;N003033;N003724;N003776;N003845;N003860;N003883;N003925;N013607;N013710;N013729;N015269;N015343;N015670;N017930;N018019;N018125;N018352;N021578;N021580
+task x method,extraction_semantic_parsing,chain_of_thought_structured_reasoning,5,N003845;N003883;N012944;N017930;N018019
+task x method,extraction_semantic_parsing,domain_templates_output_constraints,28,N000344;N002976;N003001;N003033;N003724;N003776;N003837;N003845;N003860;N003883;N003925;N012944;N013607;N013710;N013729;N015269;N015343;N015358;N015670;N017916;N017928;N017930;N018019;N018125;N018352;N019754;N021578;N021580
+task x method,extraction_semantic_parsing,retrieval_augmented_generation,8,N003001;N003776;N003925;N012944;N013607;N015670;N018019;N018125
+task x method,extraction_semantic_parsing,knowledge_graph_output,17,N000344;N002976;N003192;N003727;N003776;N003845;N003883;N015358;N015604;N015611;N015670;N017928;N018019;N018055;N018099;N018927;N019646
+task x method,extraction_semantic_parsing,knowledge_graph_enhancement,6,N000344;N003192;N012944;N018019;N018099;N019646
+task x method,extraction_semantic_parsing,agent_multimodel_workflow,5,N002976;N003925;N015343;N018352;B119-00391
+task x method,topic_semantic_representation,domain_specific_pretraining,2,N015661;N018215
+task x method,topic_semantic_representation,full_parameter_finetuning,0,
+task x method,topic_semantic_representation,parameter_efficient_finetuning,1,N017932
+task x method,topic_semantic_representation,supervised_task_training,7,N003853;N015661;N015667;N015850;N016392;N017932;N018215
+task x method,topic_semantic_representation,data_augmentation,2,N017932;N018215
+task x method,topic_semantic_representation,few_shot_training_adaptation,0,
+task x method,topic_semantic_representation,zero_few_shot_prompting,2,N015269;N015850
+task x method,topic_semantic_representation,chain_of_thought_structured_reasoning,0,
+task x method,topic_semantic_representation,domain_templates_output_constraints,3,N015269;N015850;N017932
+task x method,topic_semantic_representation,retrieval_augmented_generation,0,
+task x method,topic_semantic_representation,knowledge_graph_output,1,N018055
+task x method,topic_semantic_representation,knowledge_graph_enhancement,0,
+task x method,topic_semantic_representation,agent_multimodel_workflow,0,
+task x method,relation_network_analysis,domain_specific_pretraining,2,N015661;N018279
+task x method,relation_network_analysis,full_parameter_finetuning,0,
+task x method,relation_network_analysis,parameter_efficient_finetuning,1,N003845
+task x method,relation_network_analysis,supervised_task_training,8,N000219;N003845;N015605;N015661;N015733;N016392;N018279;N019646
+task x method,relation_network_analysis,data_augmentation,1,N018279
+task x method,relation_network_analysis,few_shot_training_adaptation,0,
+task x method,relation_network_analysis,zero_few_shot_prompting,5,N003845;N003883;N004168;N015269;N015670
+task x method,relation_network_analysis,chain_of_thought_structured_reasoning,2,N003845;N003883
+task x method,relation_network_analysis,domain_templates_output_constraints,5,N003845;N003883;N004168;N015269;N015670
+task x method,relation_network_analysis,retrieval_augmented_generation,1,N015670
+task x method,relation_network_analysis,knowledge_graph_output,4,N003845;N003883;N015670;N019646
+task x method,relation_network_analysis,knowledge_graph_enhancement,2,N004168;N019646
+task x method,relation_network_analysis,agent_multimodel_workflow,1,N004168
+task x method,knowledge_graph_construction,domain_specific_pretraining,1,N018099
+task x method,knowledge_graph_construction,full_parameter_finetuning,0,
+task x method,knowledge_graph_construction,parameter_efficient_finetuning,5,N003766;N003845;N015358;N017928;N019474
+task x method,knowledge_graph_construction,supervised_task_training,14,N003192;N003727;N003766;N003776;N003845;N014149;N015358;N015604;N015611;N017928;N018099;N018927;N019474;N019646
+task x method,knowledge_graph_construction,data_augmentation,2,N003727;N019474
+task x method,knowledge_graph_construction,few_shot_training_adaptation,0,
+task x method,knowledge_graph_construction,zero_few_shot_prompting,10,N000216;N000344;N002976;N003776;N003845;N003883;N014149;N015670;N018019;N019474
+task x method,knowledge_graph_construction,chain_of_thought_structured_reasoning,3,N003845;N003883;N018019
+task x method,knowledge_graph_construction,domain_templates_output_constraints,11,N000216;N000344;N002976;N003766;N003776;N003845;N003883;N015358;N015670;N017928;N018019
+task x method,knowledge_graph_construction,retrieval_augmented_generation,5,N000216;N003766;N003776;N015670;N018019
+task x method,knowledge_graph_construction,knowledge_graph_output,19,N000344;N002976;N003192;N003727;N003776;N003845;N003883;N014149;N015358;N015604;N015611;N015670;N017928;N018019;N018055;N018099;N018927;N019474;N019646
+task x method,knowledge_graph_construction,knowledge_graph_enhancement,7,N000216;N000344;N003192;N003766;N018019;N018099;N019646
+task x method,knowledge_graph_construction,agent_multimodel_workflow,2,N000216;N002976
+task x method,retrieval_question_answering,domain_specific_pretraining,2,N014524;N018099
+task x method,retrieval_question_answering,full_parameter_finetuning,0,
+task x method,retrieval_question_answering,parameter_efficient_finetuning,3,N003766;N003779;N018032
+task x method,retrieval_question_answering,supervised_task_training,10,N003192;N003766;N003776;N003779;N003853;N014524;N014605;N018032;N018099;N019646
+task x method,retrieval_question_answering,data_augmentation,0,
+task x method,retrieval_question_answering,few_shot_training_adaptation,0,
+task x method,retrieval_question_answering,zero_few_shot_prompting,15,N000216;N000344;N002975;N003001;N003053;N003774;N003776;N004168;N012970;N013607;N013729;N018019;N018032;N018125;N021572
+task x method,retrieval_question_answering,chain_of_thought_structured_reasoning,1,N018019
+task x method,retrieval_question_answering,domain_templates_output_constraints,17,N000216;N000344;N003001;N003053;N003766;N003774;N003776;N003779;N004168;N012970;N013607;N013729;N018019;N018032;N018125;N018181;N021572
+task x method,retrieval_question_answering,retrieval_augmented_generation,13,N000216;N003001;N003053;N003766;N003774;N003776;N003779;N013607;N018019;N018032;N018125;N018181;N021572
+task x method,retrieval_question_answering,knowledge_graph_output,6,N000344;N003192;N003776;N018019;N018099;N019646
+task x method,retrieval_question_answering,knowledge_graph_enhancement,8,N000216;N000344;N003192;N003766;N004168;N018019;N018099;N019646
+task x method,retrieval_question_answering,agent_multimodel_workflow,3,N000216;N004168;N018032
+task x method,generation_reasoning,domain_specific_pretraining,3,N000174;N015314;N018099
+task x method,generation_reasoning,full_parameter_finetuning,0,
+task x method,generation_reasoning,parameter_efficient_finetuning,5,N003766;N003779;N013706;N017932;N018032
+task x method,generation_reasoning,supervised_task_training,16,N000174;N003766;N003776;N003779;N003803;N012944;N013706;N015256;N015314;N015412;N015850;N016392;N017916;N017932;N018032;N018099
+task x method,generation_reasoning,data_augmentation,3,N013706;N015314;N017932
+task x method,generation_reasoning,few_shot_training_adaptation,0,
+task x method,generation_reasoning,zero_few_shot_prompting,24,N000123;N000216;N003001;N003033;N003053;N003774;N003776;N003860;N003899;N003925;N004168;N012970;N013710;N013769;N015343;N015670;N015850;N018019;N018032;N018120;N018125;N018288;N021572;B119-01785
+task x method,generation_reasoning,chain_of_thought_structured_reasoning,5,N003803;N012944;N013769;N018019;N018156
+task x method,generation_reasoning,domain_templates_output_constraints,38,N000123;N000216;N003001;N003033;N003053;N003766;N003774;N003776;N003779;N003803;N003860;N003899;N003925;N004168;N012944;N012970;N013706;N013710;N013769;N015256;N015314;N015343;N015412;N015670;N015850;N017916;N017932;N018019;N018032;N018056;N018120;N018125;N018156;N018181;N018288;N019990;N021572;B119-01785
+task x method,generation_reasoning,retrieval_augmented_generation,17,N000216;N003001;N003053;N003766;N003774;N003776;N003779;N003899;N003925;N012944;N013706;N015670;N018019;N018032;N018125;N018181;N021572
+task x method,generation_reasoning,knowledge_graph_output,4,N003776;N015670;N018019;N018099
+task x method,generation_reasoning,knowledge_graph_enhancement,7,N000216;N003766;N004168;N012944;N013706;N018019;N018099
+task x method,generation_reasoning,agent_multimodel_workflow,8,N000216;N003803;N003925;N004168;N015314;N015343;N018032;N018120
+context x model,Safety reports and accident/incident text analysis,Encoder-based PLMs,34,N000215;N000219;N003727;N003853;N003901;N005277;N005381;N007410;N013630;N014050;N014149;N014390;N014449;N014605;N015500;N015502;N015605;N015611;N015628;N015656;N015658;N015662;N015684;N015716;N015717;N015724;N015733;N016548;N018215;N018218;N018279;N018923;N018927;B119-01563
+context x model,Safety reports and accident/incident text analysis,Generative PLMs,16,N002975;N002981;N003001;N003033;N003753;N003845;N003883;N013607;N013706;N013729;N015670;N016392;N017930;N018004;N018019;N018125
+context x model,Safety reports and accident/incident text analysis,Hybrid approaches,5,N003776;N015314;N015850;N017932;N018055
+context x model,Human factors analysis and training support,Encoder-based PLMs,2,N015369;N015667
+context x model,Human factors analysis and training support,Generative PLMs,13,N000216;N003053;N003774;N013710;N015269;N018056;N018120;N018156;N018288;N018302;N019990;N021572;B119-01785
+context x model,Human factors analysis and training support,Hybrid approaches,0,
+context x model,ATC communication and operational semantics,Encoder-based PLMs,16,N002988;N003804;N008387;N015309;N015412;N015603;N015607;N015615;N015661;N015665;N018430;N019334;N019646;N019754;B119-00220;B119-00391
+context x model,ATC communication and operational semantics,Generative PLMs,8,N003724;N003837;N003925;N004168;N015256;N015343;N021578;N021580
+context x model,ATC communication and operational semantics,Hybrid approaches,0,
+context x model,Maintenance and airworthiness information,Encoder-based PLMs,4,N003192;N014055;N019792;N020068
+context x model,Maintenance and airworthiness information,Generative PLMs,7,N002976;N003766;N003779;N017916;N017928;N018032;N019474
+context x model,Maintenance and airworthiness information,Hybrid approaches,2,N000344;N018099
+context x model,"Aeronautical information, regulations, and procedures",Encoder-based PLMs,6,N000174;N014524;N015239;N015604;N021596;B119-00528
+context x model,"Aeronautical information, regulations, and procedures",Generative PLMs,9,N000123;N003803;N003860;N003899;N012944;N012970;N013769;N018181;N018352
+context x model,"Aeronautical information, regulations, and procedures",Hybrid approaches,1,N015358
+year x model,2021,Encoder-based PLMs,3,N003192;N014524;N015500
+year x model,2021,Generative PLMs,0,
+year x model,2021,Hybrid approaches,0,
+year x model,2022,Encoder-based PLMs,4,N000174;N014605;N018218;B119-00391
+year x model,2022,Generative PLMs,0,
+year x model,2022,Hybrid approaches,0,
+year x model,2023,Encoder-based PLMs,8,N002988;N008387;N014390;N014449;N015412;N015656;N019754;N020068
+year x model,2023,Generative PLMs,2,N018004;N019990
+year x model,2023,Hybrid approaches,0,
+year x model,2024,Encoder-based PLMs,17,N000215;N000219;N003853;N014050;N014055;N014149;N015604;N015611;N015615;N015733;N016548;N018215;N019646;N019792;B119-00220;B119-00528;B119-01563
+year x model,2024,Generative PLMs,5,N003053;N016392;N017916;N017930;B119-01785
+year x model,2024,Hybrid approaches,1,N000344
+year x model,2025,Encoder-based PLMs,18,N003804;N005277;N005381;N007410;N013630;N015309;N015369;N015603;N015605;N015607;N015658;N015661;N015662;N015665;N015684;N015724;N019334;N021596
+year x model,2025,Generative PLMs,29,N000123;N000216;N002975;N002976;N002981;N003001;N003033;N003766;N003774;N003779;N003803;N003845;N013607;N013706;N013710;N013729;N013769;N015256;N015670;N017928;N018125;N018156;N018181;N018288;N018352;N019474;N021572;N021578;N021580
+year x model,2025,Hybrid approaches,1,N018099
+year x model,2026,Encoder-based PLMs,12,N003727;N003901;N015239;N015502;N015628;N015667;N015716;N015717;N018279;N018430;N018923;N018927
+year x model,2026,Generative PLMs,17,N003724;N003753;N003837;N003860;N003883;N003899;N003925;N004168;N012944;N012970;N015269;N015343;N018019;N018032;N018056;N018120;N018302
+year x model,2026,Hybrid approaches,6,N003776;N015314;N015358;N015850;N017932;N018055

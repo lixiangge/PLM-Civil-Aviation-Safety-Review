@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use these research data, please cite the dataset and the associated systematic review."
+title: "Pre-trained Language Models in Civil Aviation Safety: A Systematic Review of Applications, Technical Approaches, and Limitations — Research Data"
+type: dataset
+version: "1.0"
+authors:
+  - family-names: Wang
+    given-names: Haofeng
+    affiliation: China Academy of Civil Aviation Science and Technology
+  - family-names: Li
+    given-names: Xiangge
+    affiliation: China Academy of Civil Aviation Science and Technology
+  - family-names: Sun
+    given-names: Mingyang
+    affiliation: China Academy of Civil Aviation Science and Technology
+  - family-names: Zhou
+    given-names: Xiuting
+    affiliation: China Academy of Civil Aviation Science and Technology
+keywords:
+  - civil aviation safety
+  - pre-trained language models
+  - natural language processing
+  - systematic review
+  - study-level coding
+  - quality assessment

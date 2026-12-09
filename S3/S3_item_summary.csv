@@ -1,0 +1,11 @@
+group,item_id,item,n_studies,n_Y,n_P,n_N,n_U,n_NA,pct_all_Y,pct_all_P,pct_all_N,pct_all_U,pct_all_NA,n_applicable_assessed,pct_Y_applicable,pct_U_applicable
+All,QA1,Research objectives and task definition,123,123,0,0,0,0,100.0,0.0,0.0,0.0,0.0,123,100.0,0.0
+All,QA2,Data provenance and sample description,123,68,54,0,1,0,55.3,43.9,0.0,0.8,0.0,123,55.3,0.8
+All,QA3,Annotation and reference quality,123,32,90,0,1,0,26.0,73.2,0.0,0.8,0.0,123,26.0,0.8
+All,QA4,Model and method specification,123,88,33,2,0,0,71.5,26.8,1.6,0.0,0.0,123,71.5,0.0
+All,QA5,Test independence and leakage control,123,11,77,5,25,5,8.9,62.6,4.1,20.3,4.1,118,9.3,21.2
+All,QA6,Appropriateness of baselines and comparisons,123,72,40,1,1,9,58.5,32.5,0.8,0.8,7.3,114,63.2,0.9
+All,QA7,Suitability of evaluation metrics,123,67,56,0,0,0,54.5,45.5,0.0,0.0,0.0,123,54.5,0.0
+All,QA8,Results reporting and uncertainty,123,10,112,1,0,0,8.1,91.1,0.8,0.0,0.0,123,8.1,0.0
+All,QA9,Error analysis and applicability limits,123,88,30,4,1,0,71.5,24.4,3.3,0.8,0.0,123,71.5,0.8
+All,QA10,Reproducibility,123,17,105,0,1,0,13.8,85.4,0.0,0.8,0.0,123,13.8,0.8

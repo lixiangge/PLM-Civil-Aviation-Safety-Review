@@ -1,0 +1,12 @@
+study_id,bibtex_key,model_route,primary_context,publication_type,year,QA1,QA2,QA3,QA4,QA5,QA6,QA7,QA8,QA9,QA10,n_Y,n_P,n_N,n_U,n_NA,n_applicable_assessed,score_lower,score_upper,score_known,score_interval,dataset_evaluation,baseline_comparison,external_validation,near_operational_validation,operational_validation
+B119-00391,B119-00391,Encoder-based PLMs,ATC communication and operational semantics,Conference paper,2022,Y,Y,P,Y,P,Y,Y,P,Y,P,6,4,0,0,0,10,80.0,80.0,80.0,"[75,100]",1,1,0,1,0
+N003053,N003053,Generative PLMs,Human factors analysis and training support,Conference paper,2024,Y,Y,Y,P,N,Y,Y,P,Y,P,6,3,1,0,0,10,75.0,75.0,75.0,"[75,100]",1,1,0,1,0
+N003774,N003774,Generative PLMs,Human factors analysis and training support,Conference paper,2025,Y,Y,P,Y,U,Y,P,P,Y,P,5,4,0,1,0,10,70.0,80.0,77.8,"[50,75)",1,1,0,1,0
+N013630,N013630,Encoder-based PLMs,Safety reports and accident/incident text analysis,Conference paper,2025,Y,Y,Y,Y,Y,NA,P,P,Y,Y,7,2,0,0,1,9,88.9,88.9,88.9,"[75,100]",1,0,1,0,0
+N015239,pan2026bigru,Encoder-based PLMs,"Aeronautical information, regulations, and procedures",Journal article,2026,Y,Y,Y,Y,P,Y,Y,Y,Y,Y,9,1,0,0,0,10,95.0,95.0,95.0,"[75,100]",1,1,0,1,0
+N017932,li2026tmcas,Hybrid approaches,Safety reports and accident/incident text analysis,Journal article,2026,Y,P,P,Y,P,Y,Y,Y,Y,P,6,4,0,0,0,10,80.0,80.0,80.0,"[75,100]",1,1,1,0,0
+N018288,N018288,Generative PLMs,Human factors analysis and training support,Journal article,2025,Y,Y,P,Y,P,Y,Y,P,Y,Y,7,3,0,0,0,10,85.0,85.0,85.0,"[75,100]",1,1,0,1,0
+N018302,N018302,Generative PLMs,Human factors analysis and training support,Journal article,2026,Y,P,P,N,P,P,P,P,Y,P,2,7,1,0,0,10,55.0,55.0,55.0,"[50,75)",1,1,1,1,0
+N018430,N018430,Encoder-based PLMs,ATC communication and operational semantics,Journal article,2026,Y,P,P,Y,P,P,Y,P,N,P,3,6,1,0,0,10,60.0,60.0,60.0,"[50,75)",1,1,1,1,0
+N021572,N021572,Generative PLMs,Human factors analysis and training support,Conference paper,2025,Y,P,Y,P,P,P,P,P,P,P,2,8,0,0,0,10,60.0,60.0,60.0,"[50,75)",1,1,0,1,0
+N021578,N021578,Generative PLMs,ATC communication and operational semantics,Conference paper,2025,Y,Y,P,Y,P,Y,Y,P,Y,P,6,4,0,0,0,10,80.0,80.0,80.0,"[75,100]",1,1,1,1,0
