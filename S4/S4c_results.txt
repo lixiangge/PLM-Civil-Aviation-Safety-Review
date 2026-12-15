@@ -1,0 +1,19 @@
+Sampling frame and 30 sampled study IDs verified.
+
+context: 27/30 (90.0%), expected agreement 27.8889%
+Unweighted kappa 0.861325, 95% percentile CI [0.680851, 1.000000]
+A rows, B columns: Reports, Human factors, ATC, Maintenance, Procedures
+[[11  0  2  0  0]
+ [ 1  3  0  0  0]
+ [ 0  0  7  0  0]
+ [ 0  0  0  4  0]
+ [ 0  0  0  0  2]]
+Disagreements: C03, C15, C25
+
+route: 27/30 (90.0%), expected agreement 44.0000%
+Unweighted kappa 0.821429, 95% percentile CI [0.612546, 1.000000]
+A rows, B columns: Encoder, Generative, Hybrid
+[[16  0  1]
+ [ 1  9  1]
+ [ 0  0  2]]
+Disagreements: C07, C17, C18

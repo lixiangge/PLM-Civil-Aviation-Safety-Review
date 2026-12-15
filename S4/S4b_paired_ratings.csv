@@ -1,0 +1,31 @@
+sample_id,study_id,context_A,context_B,route_A,route_B
+C01,N014055,Maintenance,Maintenance,Encoder,Encoder
+C02,N003727,Reports,Reports,Encoder,Encoder
+C03,N015603,Reports,ATC,Encoder,Encoder
+C04,N007410,Reports,Reports,Encoder,Encoder
+C05,N015607,ATC,ATC,Encoder,Encoder
+C06,N015615,ATC,ATC,Encoder,Encoder
+C07,N015850,Reports,Reports,Generative,Hybrid
+C08,N013729,Reports,Reports,Generative,Generative
+C09,N015628,Reports,Reports,Encoder,Encoder
+C10,N021580,ATC,ATC,Generative,Generative
+C11,N003766,Maintenance,Maintenance,Generative,Generative
+C12,N018156,Human factors,Human factors,Generative,Generative
+C13,N003901,Reports,Reports,Encoder,Encoder
+C14,N019334,ATC,ATC,Encoder,Encoder
+C15,N002981,Human factors,Reports,Generative,Generative
+C16,N015658,Reports,Reports,Encoder,Encoder
+C17,N005381,Reports,Reports,Encoder,Hybrid
+C18,N003033,Reports,Reports,Generative,Encoder
+C19,N021572,Human factors,Human factors,Generative,Generative
+C20,N012944,Procedures,Procedures,Generative,Generative
+C21,N000344,Maintenance,Maintenance,Hybrid,Hybrid
+C22,N004168,ATC,ATC,Generative,Generative
+C23,N018055,Reports,Reports,Hybrid,Hybrid
+C24,N019646,ATC,ATC,Encoder,Encoder
+C25,N018215,Reports,ATC,Encoder,Encoder
+C26,N003192,Maintenance,Maintenance,Encoder,Encoder
+C27,N016548,Reports,Reports,Encoder,Encoder
+C28,N021596,Procedures,Procedures,Encoder,Encoder
+C29,N015667,Human factors,Human factors,Encoder,Encoder
+C30,N015256,ATC,ATC,Generative,Generative
