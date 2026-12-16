@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: "If you use these research data, please cite the dataset and the associated systematic review."
 title: "Pre-trained Language Models in Civil Aviation Safety: A Systematic Review of Applications, Technical Approaches, and Limitations — Research Data"
 type: dataset
-version: "1.1"
+version: "1.2"
 authors:
   - family-names: Wang
     given-names: Haofeng

@@ -2,7 +2,7 @@
 
 Research data accompanying the systematic review **Pre-trained Language Models in Civil Aviation Safety: A Systematic Review of Applications, Technical Approaches, and Limitations** by Haofeng Wang, Xiangge Li, Mingyang Sun, and Xiuting Zhou, China Academy of Civil Aviation Science and Technology.
 
-**Dataset version:** 1.1  
+**Dataset version:** 1.2  
 **Publication cutoff for included studies:** 8 September 2026 (inclusive)
 
 ## Overview
@@ -17,6 +17,9 @@ The dataset covers 123 independent studies represented by 125 reports. It includ
 | [S2 — Eligibility decisions](S2/S2_README.md) | 161 database full-text exclusions, two companion-report linkages, and 25 backward-citation candidate decisions (five included, 20 not included). |
 | [S3 — Quality assessment](S3/S3_Quality_Assessment_Codebook.md) | 1,230 item-level ratings, supporting locators and rationales, the assessment checklist, study scores and descriptive sensitivity analyses. |
 | [S4 — Inter-rater agreement](S4/README.md) | Sampling frame, independent ratings for 30 studies, agreement estimates for primary application context and model route, and Python code to reproduce the analysis. |
+| [S5 — Search strategies](S5/README.md) | Search dates, fields, queries, filters and record counts for six databases, with the procedure for backward citation searching. |
+
+Version 1.2 adds S5. All files in S1–S4 are unchanged from [version 1.1](https://github.com/lixiangge/PLM-Civil-Aviation-Safety-Review/releases/tag/v1.1).
 
 Version 1.1 adds S4. The files in S1–S3 and the original study classifications are unchanged from [version 1.0](https://github.com/lixiangge/PLM-Civil-Aviation-Safety-Review/releases/tag/v1.0).
 
@@ -26,7 +29,7 @@ Blank bibliographic identifiers or URLs mean the value was not recorded in the s
 
 ## Citation
 
-Wang, H.; Li, X.; Sun, M.; Zhou, X. *Pre-trained Language Models in Civil Aviation Safety: A Systematic Review of Applications, Technical Approaches, and Limitations — Research Data*, version 1.1 (2026). Cite the associated review when using its research findings. Machine-readable citation information is provided in [CITATION.cff](CITATION.cff).
+Wang, H.; Li, X.; Sun, M.; Zhou, X. *Pre-trained Language Models in Civil Aviation Safety: A Systematic Review of Applications, Technical Approaches, and Limitations — Research Data*, version 1.2 (2026). Cite the associated review when using its research findings. Machine-readable citation information is provided in [CITATION.cff](CITATION.cff).
 
 ## Source publications
 
